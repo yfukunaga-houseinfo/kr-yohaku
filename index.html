@@ -3,644 +3,366 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>余泊 Yohaku｜海辺の古民家で、暮らすように泊まる｜長崎・大村湾</title>
-<meta name="description" content="長崎・大村湾を望む一日一組の古民家を一棟貸切。日本の家で暮らすように泊まり、長崎を巡る——余泊 Yohaku。長崎空港から車で約15分。">
-<meta property="og:title" content="余泊 Yohaku｜海辺の古民家で、暮らすように泊まる">
-<meta property="og:description" content="長崎・大村湾を望む一日一組の古民家。日本の住宅体験 × 長崎周辺観光。">
-<meta property="og:type" content="website">
-<meta property="og:image" content="images/hero-sunset.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<title>余泊 Yohaku — 海辺の古民家で、暮らすように泊まる</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#181410; --ink-soft:#2a241d;
-    --paper:#f4efe6; --paper-2:#ece4d6;
-    --white:#fdfaf5;
-    --sea:#3f6f80; --sea-deep:#214956;
-    --wood:#8a6e46; --wood-2:#9c7d52; --wood-light:#c8ad84;
-    --accent:#bd5b29; --accent-2:#a44c20;
-    --line:rgba(24,20,16,.12);
-    --r:2px;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{
-    font-family:'Noto Sans JP',sans-serif;
-    background:var(--paper); color:var(--ink);
-    overflow-x:hidden; line-height:1.8; font-weight:300;
-    letter-spacing:.02em;
-  }
-  img{display:block;max-width:100%;height:auto}
-  a{color:inherit}
-  .mincho{font-family:'Shippori Mincho',serif}
+  :root { --ink:#1a1612; --paper:#f5f0e8; --sea:#4a7c8e; --wood:#8b6f47; --wood-light:#c4a882; --mist:#e8e0d0; --white:#fdfaf5; --accent:#c0622d; }
+  *{margin:0;padding:0;box-sizing:border-box;} html{scroll-behavior:smooth;}
+  body{font-family:'Noto Sans JP',sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden;}
+  .hero{position:relative;height:100svh;min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;}
+  .hero-bg{position:absolute;inset:0;background-image:url('hero-bg.jpg');background-size:cover;background-position:center 50%;transform:scale(1.05);animation:slowZoom 20s ease-in-out infinite alternate;}
+  @keyframes slowZoom{from{transform:scale(1.05);}to{transform:scale(1.12);}}
+  .hero-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(26,22,18,0.05) 0%,rgba(26,22,18,0.25) 40%,rgba(26,22,18,0.78) 80%,rgba(26,22,18,0.95) 100%);}
+  .hero-badge{position:absolute;top:6vh;left:6vw;z-index:3;animation:fadeIn 1.2s ease forwards;}
+  .hero-badge-main{font-family:'Shippori Mincho',serif;font-size:clamp(1.1rem,3vw,1.5rem);color:var(--white);letter-spacing:0.2em;}
+  .hero-badge-sub{font-size:0.65rem;color:var(--wood-light);letter-spacing:0.25em;margin-top:0.3rem;}
+  .hero-content{position:relative;z-index:2;padding:0 6vw 10vh;max-width:780px;}
+  .hero-eyebrow{font-size:clamp(0.7rem,2vw,0.85rem);color:var(--wood-light);letter-spacing:0.25em;margin-bottom:1rem;font-weight:300;opacity:0;animation:fadeUp 0.8s ease 0.4s forwards;}
+  .hero-title{font-family:'Shippori Mincho',serif;font-size:clamp(2.6rem,8vw,5.5rem);font-weight:600;color:var(--white);line-height:1.25;margin-bottom:1.5rem;opacity:0;animation:fadeUp 0.9s ease 0.6s forwards;}
+  .hero-title em{font-style:normal;color:var(--wood-light);display:block;font-size:0.55em;font-weight:400;letter-spacing:0.08em;margin-top:0.3em;}
+  .hero-sub{font-size:clamp(0.85rem,2.5vw,1rem);color:rgba(253,250,245,0.78);font-weight:300;line-height:2;max-width:480px;margin-bottom:2.5rem;opacity:0;animation:fadeUp 0.9s ease 0.8s forwards;}
+  .hero-cta{display:inline-block;padding:0.9em 2.5em;background:var(--accent);color:var(--white);font-family:'Shippori Mincho',serif;font-size:1rem;letter-spacing:0.12em;text-decoration:none;transition:all 0.3s ease;opacity:0;animation:fadeUp 0.9s ease 1s forwards;}
+  .hero-cta:hover{background:#a5521f;transform:translateY(-2px);}
+  .section-inner{max-width:900px;margin:0 auto;padding:0 6vw;}
+  .section-label{font-size:0.68rem;letter-spacing:0.3em;color:var(--wood);margin-bottom:1.2rem;font-weight:500;}
+  .section-title{font-family:'Shippori Mincho',serif;font-size:clamp(1.8rem,5vw,3rem);font-weight:600;line-height:1.45;margin-bottom:1.5rem;}
+  .section-body{font-size:clamp(0.88rem,2.5vw,1rem);line-height:2.1;color:#3a3028;font-weight:300;}
+  .affinity{background:var(--ink);padding:12vw 0;}
+  .affinity .section-title{color:var(--white);} .affinity .section-body{color:rgba(253,250,245,0.68);} .affinity .section-label{color:var(--wood-light);}
+  .affinity-quote{font-family:'Shippori Mincho',serif;font-size:clamp(1.3rem,4vw,2rem);color:var(--wood-light);line-height:1.8;border-left:3px solid var(--accent);padding-left:1.5rem;margin:3rem 0;}
+  .concept{padding:12vw 0;background:var(--white);}
+  .concept-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:4rem;}
+  .concept-card{padding:2.5rem 2rem;border:1px solid var(--mist);position:relative;transition:background 0.3s ease;}
+  .concept-card:hover{background:var(--paper);}
+  .concept-number{font-family:'Shippori Mincho',serif;font-size:2.8rem;color:var(--mist);position:absolute;top:1rem;right:1.2rem;line-height:1;}
+  .concept-card-title{font-family:'Shippori Mincho',serif;font-size:1.1rem;font-weight:600;margin-bottom:0.7rem;}
+  .concept-card-body{font-size:0.87rem;line-height:1.9;color:#5a5048;font-weight:300;}
+  .photo-split{display:grid;grid-template-columns:1fr 1fr;min-height:60vh;}
+  .photo-split-img{position:relative;overflow:hidden;}
+  .photo-split-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.6s ease;}
+  .photo-split-img:hover img{transform:scale(1.04);}
+  .photo-split-text{background:var(--ink);display:flex;flex-direction:column;justify-content:center;padding:6vw;}
+  .photo-split-text .section-title{color:var(--white);} .photo-split-text .section-body{color:rgba(253,250,245,0.7);} .photo-split-text .section-label{color:var(--wood-light);}
+  .living{padding:12vw 0;background:var(--paper);}
+  .living-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:3rem;}
+  .living-item{position:relative;aspect-ratio:3/4;overflow:hidden;cursor:pointer;}
+  .living-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s ease;}
+  .living-item:hover img{transform:scale(1.06);}
+  .living-item-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(26,22,18,0.88) 0%,transparent 55%);}
+  .living-item-info{position:absolute;bottom:0;left:0;right:0;padding:1.2rem;z-index:1;}
+  .living-item-icon{font-size:1.4rem;margin-bottom:0.3rem;}
+  .living-item-name{font-family:'Shippori Mincho',serif;font-size:0.95rem;color:var(--white);font-weight:600;}
+  .living-item-desc{font-size:0.75rem;color:rgba(253,250,245,0.68);margin-top:0.25rem;line-height:1.5;font-weight:300;}
+  .floorplan{padding:12vw 0;background:var(--white);}
+  .floorplan-img{margin-top:3rem;width:100%;border:1px solid var(--mist);}
+  .floorplan-img img{width:100%;display:block;}
+  .course{padding:12vw 0;background:var(--ink);}
+  .course .section-title{color:var(--white);} .course .section-body{color:rgba(253,250,245,0.65);} .course .section-label{color:var(--wood-light);}
+  .course-maps{display:grid;grid-template-columns:1fr 1fr;gap:3px;margin-top:2.5rem;align-items:stretch;}
+  .course-maps img{width:100%;height:100%;object-fit:cover;display:block;border:1px solid rgba(255,255,255,0.08);}
 
-  /* ---- grain texture ---- */
-  .grain{
-    position:fixed; inset:0; z-index:9000; pointer-events:none;
-    opacity:.05; mix-blend-mode:multiply;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  /* ---- nav ---- */
-  .nav{
-    position:fixed; top:0; left:0; right:0; z-index:1000;
-    display:flex; align-items:center; justify-content:space-between;
-    padding:1.1rem 5vw; transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
-  }
-  .nav.solid{ background:rgba(244,239,230,.92); backdrop-filter:blur(10px); padding:.7rem 5vw; box-shadow:0 1px 0 var(--line); }
-  .nav-brand{ display:flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--white); transition:color .4s ease; }
-  .nav.solid .nav-brand{ color:var(--ink); }
-  .nav-brand .mark{ width:30px; height:24px; }
-  .nav-brand .wm{ font-family:'Shippori Mincho',serif; font-size:1.25rem; font-weight:600; letter-spacing:.28em; }
-  .nav-links{ display:flex; align-items:center; gap:2rem; }
-  .nav-links a{ font-size:.8rem; letter-spacing:.12em; text-decoration:none; color:rgba(253,250,245,.85); transition:color .3s ease; }
-  .nav.solid .nav-links a{ color:var(--ink-soft); }
-  .nav-links a.navlink:hover{ color:var(--accent); }
-  .nav-cta{
-    padding:.6em 1.4em; border:1px solid currentColor; border-radius:var(--r);
-    font-family:'Shippori Mincho',serif; font-size:.82rem; letter-spacing:.1em;
-  }
-  .nav-cta:hover{ background:var(--accent); border-color:var(--accent); color:var(--white)!important; }
-  .nav-toggle{ display:none; }
-  @media(max-width:860px){
-    .nav-links{ display:none; }
-    .nav-cta.always{ display:inline-block; color:var(--white); border-color:rgba(253,250,245,.6);}
-    .nav.solid .nav-cta.always{ color:var(--ink); border-color:var(--ink); }
-  }
-
-  /* ---- hero ---- */
-  .hero{ position:relative; height:100svh; min-height:620px; display:flex; flex-direction:column; justify-content:flex-end; overflow:hidden; background:var(--ink); }
-  .hero-img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; will-change:transform; }
-  .hero-veil{ position:absolute; inset:0; background:
-      linear-gradient(to bottom, rgba(20,16,12,.30) 0%, rgba(20,16,12,.10) 32%, rgba(20,16,12,.55) 78%, rgba(20,16,12,.86) 100%); }
-  .hero-vert{ position:absolute; top:18vh; right:6vw; writing-mode:vertical-rl; font-family:'Shippori Mincho',serif;
-      font-size:clamp(.95rem,1.6vw,1.1rem); letter-spacing:.5em; color:rgba(253,250,245,.78); z-index:2; }
-  .hero-vert::after{ content:""; display:block; width:1px; height:64px; background:rgba(253,250,245,.5); margin:1.2rem auto 0; }
-  .hero-inner{ position:relative; z-index:2; padding:0 5vw 11vh; max-width:920px; }
-  .hero-eyebrow{ font-size:clamp(.7rem,2vw,.82rem); color:var(--wood-light); letter-spacing:.32em; margin-bottom:1.2rem; }
-  .hero-title{ font-family:'Shippori Mincho',serif; font-weight:600; color:var(--white);
-      font-size:clamp(2.7rem,8vw,5.6rem); line-height:1.18; letter-spacing:.02em; }
-  .hero-title .small{ display:block; font-size:.42em; font-weight:400; color:var(--wood-light); letter-spacing:.16em; margin-top:1rem; }
-  .hero-sub{ margin-top:1.8rem; max-width:30em; color:rgba(253,250,245,.82); font-size:clamp(.9rem,2.2vw,1.02rem); line-height:2.1; }
-  .hero-actions{ margin-top:2.4rem; display:flex; gap:1rem; flex-wrap:wrap; }
-  .scrolldot{ position:absolute; bottom:3vh; left:50%; transform:translateX(-50%); z-index:2; }
-  .scrolldot span{ display:block; width:1px; height:48px; background:linear-gradient(rgba(253,250,245,.7),transparent); margin:0 auto; animation:dropline 2.2s ease-in-out infinite; }
-  @keyframes dropline{ 0%{transform:scaleY(0);transform-origin:top} 45%{transform:scaleY(1);transform-origin:top} 55%{transform:scaleY(1);transform-origin:bottom} 100%{transform:scaleY(0);transform-origin:bottom} }
-
-  /* ---- buttons ---- */
-  .btn{ display:inline-flex; align-items:center; gap:.6em; padding:.95em 2.2em; font-family:'Shippori Mincho',serif;
-      font-size:.98rem; letter-spacing:.08em; text-decoration:none; border-radius:var(--r); transition:transform .3s ease, background .3s ease, color .3s ease, border-color .3s ease; }
-  .btn-fill{ background:var(--accent); color:var(--white); }
-  .btn-fill:hover{ background:var(--accent-2); transform:translateY(-3px); }
-  .btn-ghost{ border:1px solid rgba(253,250,245,.5); color:rgba(253,250,245,.92); }
-  .btn-ghost:hover{ border-color:var(--white); color:var(--white); transform:translateY(-3px); }
-  .btn-outline{ border:1px solid var(--ink); color:var(--ink); }
-  .btn-outline:hover{ background:var(--ink); color:var(--paper); transform:translateY(-3px); }
-
-  /* ---- layout primitives ---- */
-  section{ position:relative; }
-  .wrap{ max-width:1120px; margin:0 auto; padding:0 5vw; }
-  .pad{ padding:clamp(5rem,13vw,9rem) 0; }
-  .label{ display:inline-flex; align-items:center; gap:.8rem; font-size:.72rem; letter-spacing:.3em; color:var(--wood); margin-bottom:1.4rem; font-weight:500; }
-  .label::before{ content:""; width:34px; height:1px; background:var(--wood); }
-  .h2{ font-family:'Shippori Mincho',serif; font-weight:600; font-size:clamp(1.9rem,4.6vw,3.1rem); line-height:1.42; letter-spacing:.01em; }
-  .lead{ font-size:clamp(.95rem,2.2vw,1.05rem); line-height:2.1; color:#41382e; max-width:42em; margin-top:1.4rem; }
-  .dark{ background:var(--ink); color:var(--white); }
-  .dark .lead{ color:rgba(253,250,245,.74); }
-  .dark .label{ color:var(--wood-light); } .dark .label::before{ background:var(--wood-light); }
-  .sea-bg{ background:var(--sea-deep); color:var(--white); }
-  .sea-bg .lead{ color:rgba(253,250,245,.82); } .sea-bg .label{ color:rgba(253,250,245,.7);} .sea-bg .label::before{background:rgba(253,250,245,.7)}
-
-  /* ---- problem ---- */
-  .problem-quote{ font-family:'Shippori Mincho',serif; font-size:clamp(1.4rem,3.6vw,2.3rem); line-height:1.7; color:var(--wood-light);
-      border-left:2px solid var(--accent); padding-left:1.6rem; margin:2.6rem 0; max-width:20em; }
-
-  /* ---- concept split ---- */
-  .split{ display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(2rem,5vw,4.5rem); align-items:center; margin-top:3.5rem; }
-  .split.rev{ direction:rtl; } .split.rev>*{ direction:ltr; }
-  .split-figure{ position:relative; }
-  .split-figure img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:var(--r); }
-  .split-figure figcaption{ position:absolute; bottom:0; left:0; writing-mode:vertical-rl; background:var(--ink); color:var(--paper);
-      font-family:'Shippori Mincho',serif; font-size:.78rem; letter-spacing:.3em; padding:1rem .55rem; transform:translateX(-30%); }
-  .concept-cards{ display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); margin-top:4rem; border:1px solid var(--line); }
-  .ccard{ background:var(--white); padding:2.4rem 2rem; position:relative; transition:background .35s ease; }
-  .ccard:hover{ background:var(--paper); }
-  .ccard .ic{ width:38px; height:38px; color:var(--accent); margin-bottom:1.1rem; }
-  .ccard .no{ position:absolute; top:1.4rem; right:1.6rem; font-family:'Shippori Mincho',serif; font-size:1rem; color:var(--wood-light); letter-spacing:.1em; }
-  .ccard h3{ font-family:'Shippori Mincho',serif; font-size:1.15rem; font-weight:600; margin-bottom:.7rem; }
-  .ccard p{ font-size:.9rem; line-height:1.95; color:#5a5046; }
-
-  /* ---- living ---- */
-  .living-feature{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.6rem; margin-top:3.4rem; }
-  .lf{ }
-  .lf .ic{ width:34px; height:34px; color:var(--wood); margin-bottom:.9rem; }
-  .lf h4{ font-family:'Shippori Mincho',serif; font-size:1.05rem; font-weight:600; margin-bottom:.4rem; }
-  .lf p{ font-size:.85rem; line-height:1.9; color:#5a5046; }
-  .living-photos{ display:grid; grid-template-columns:2fr 1fr; gap:1rem; margin-top:3.4rem; }
-  .living-photos img{ width:100%; height:100%; object-fit:cover; border-radius:var(--r); }
-  .living-photos .stack{ display:grid; gap:1rem; }
-
-  /* ---- floorplan ---- */
-  .plan{ display:grid; grid-template-columns:1.3fr 1fr; gap:clamp(2rem,5vw,4rem); align-items:center; margin-top:3rem; }
-  .plan img{ width:100%; border:1px solid var(--line); border-radius:var(--r); background:#fff; }
-  .specs{ list-style:none; }
-  .specs li{ display:flex; justify-content:space-between; gap:1rem; padding:.85rem 0; border-bottom:1px solid var(--line); font-size:.9rem; }
-  .specs li span:first-child{ color:#766a5c; } .specs li span:last-child{ font-weight:500; text-align:right; }
-
-  /* ---- course ---- */
-  .course-top{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,3.5rem); align-items:center; }
-  .course-map img{ width:100%; border-radius:var(--r); }
-  .tabs{ display:flex; gap:.4rem; margin-top:3rem; flex-wrap:wrap; }
-  .tab{ padding:.7rem 1.4rem; font-family:'Shippori Mincho',serif; font-size:.9rem; letter-spacing:.06em; color:rgba(253,250,245,.55);
-      border:1px solid rgba(253,250,245,.2); border-radius:999px; cursor:pointer; transition:all .3s ease; background:transparent; }
-  .tab.active{ color:var(--ink); background:var(--wood-light); border-color:var(--wood-light); }
-  .days{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; margin-top:2rem; background:rgba(253,250,245,.12); border:1px solid rgba(253,250,245,.12); }
-  .day{ background:#15110d; padding:1.9rem 1.5rem; }
-  .day.ghost{ opacity:.38; }
-  .day .d{ font-size:.66rem; letter-spacing:.26em; color:var(--accent); margin-bottom:.5rem; }
-  .day h4{ font-family:'Shippori Mincho',serif; font-size:1.02rem; font-weight:600; color:var(--white); margin-bottom:1rem; }
-  .day ul{ list-style:none; }
-  .day li{ font-size:.82rem; line-height:1.55; color:rgba(253,250,245,.66); padding:.45rem 0; border-bottom:1px solid rgba(253,250,245,.08); }
-  .day li:last-child{ border-bottom:none; }
-  .pane{ display:none; }
-  .pane.active{ display:block; animation:fadeIn .5s ease; }
-  .course-note{ margin-top:1.4rem; font-size:.8rem; color:rgba(253,250,245,.5); line-height:1.8; }
-  @keyframes fadeIn{ from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:none} }
-
-  /* ---- reviews ---- */
-  .reviews{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.6rem; margin-top:3.4rem; }
-  .rev{ background:var(--white); border-top:2px solid var(--wood-light); padding:2rem 1.8rem; }
-  .rev .stars{ display:flex; gap:2px; color:var(--accent); margin-bottom:1rem; }
-  .rev .stars svg{ width:15px; height:15px; }
-  .rev p{ font-size:.9rem; line-height:1.95; color:#3f372e; margin-bottom:1.2rem; }
-  .rev .who{ font-size:.78rem; color:var(--wood); letter-spacing:.04em; }
-
-  /* ---- pricing ---- */
-  .price-card{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,4vw,3.2rem); background:var(--white); border:1px solid var(--line); border-radius:var(--r); padding:clamp(2rem,4vw,3.2rem); margin-top:3rem; }
-  .price-amt{ font-family:'Shippori Mincho',serif; font-size:clamp(2.4rem,6vw,3.4rem); font-weight:700; line-height:1; }
-  .price-amt small{ font-size:.9rem; font-weight:400; color:#776a5c; margin-left:.4rem; }
-  .price-sub{ font-family:'Shippori Mincho',serif; font-size:1.1rem; margin-bottom:.6rem; }
-  .price-note{ font-size:.82rem; color:#6a5e50; line-height:1.85; margin-top:.7rem; }
-  .badge{ display:inline-block; background:var(--accent); color:var(--white); font-family:'Shippori Mincho',serif; font-size:.76rem; padding:.3em .9em; border-radius:999px; margin-top:1rem; letter-spacing:.06em; }
-  .perks{ list-style:none; }
-  .perks li{ display:flex; gap:.7rem; align-items:flex-start; padding:.7rem 0; border-bottom:1px solid var(--line); font-size:.9rem; }
-  .perks li svg{ width:18px; height:18px; color:var(--accent); flex-shrink:0; margin-top:.2em; }
-
-  /* ---- support / access ---- */
-  .support-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1px; margin-top:3.4rem; background:rgba(253,250,245,.18); border:1px solid rgba(253,250,245,.18); }
-  .sup{ background:rgba(255,255,255,.04); padding:2rem 1.4rem; text-align:center; transition:background .3s ease; }
-  .sup:hover{ background:rgba(255,255,255,.10); }
-  .sup .ic{ width:34px; height:34px; color:var(--white); margin:0 auto .9rem; }
-  .sup h4{ font-family:'Shippori Mincho',serif; font-size:.96rem; color:var(--white); margin-bottom:.5rem; }
-  .sup p{ font-size:.78rem; line-height:1.7; color:rgba(253,250,245,.72); }
-  .access{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,3.5rem); align-items:center; margin-top:3.6rem; }
-  .access img{ width:100%; border-radius:var(--r); background:#fff; }
-  .access .ai{ list-style:none; } .access .ai li{ padding:.7rem 0; border-bottom:1px solid rgba(253,250,245,.2); font-size:.9rem; color:rgba(253,250,245,.86);}
-  .access .ai li b{ color:var(--white); font-weight:500; margin-right:.6rem; }
-
-  /* ---- cta ---- */
-  .cta{ position:relative; text-align:center; overflow:hidden; }
-  .cta-bg{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
-  .cta-veil{ position:absolute; inset:0; background:linear-gradient(rgba(20,16,12,.74),rgba(20,16,12,.82)); }
-  .cta .inner{ position:relative; z-index:2; }
-  .cta .h2,.cta .lead{ color:var(--white); margin-left:auto; margin-right:auto; }
-  .cta-actions{ display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; margin-top:2.6rem; }
-
-  /* ---- faq ---- */
-  .faq-list{ margin-top:3rem; border-top:1px solid var(--line); }
-  .fitem{ border-bottom:1px solid var(--line); }
-  .fq{ display:flex; justify-content:space-between; gap:1rem; align-items:center; padding:1.5rem 0; cursor:pointer; font-family:'Shippori Mincho',serif; font-size:1.02rem; font-weight:500; }
-  .fq .pm{ position:relative; width:22px; height:22px; flex-shrink:0; }
-  .fq .pm::before,.fq .pm::after{ content:""; position:absolute; background:var(--wood); transition:transform .3s ease; }
-  .fq .pm::before{ top:50%; left:0; right:0; height:1.5px; transform:translateY(-50%); }
-  .fq .pm::after{ left:50%; top:0; bottom:0; width:1.5px; transform:translateX(-50%); }
-  .fitem.open .fq .pm::after{ transform:translateX(-50%) scaleY(0); }
-  .fa{ max-height:0; overflow:hidden; transition:max-height .4s ease; }
-  .fitem.open .fa{ max-height:260px; }
-  .fa p{ padding-bottom:1.5rem; font-size:.9rem; line-height:1.95; color:#5a5046; }
-
-  /* ---- footer ---- */
-  footer{ background:var(--ink); color:var(--white); padding:4.5rem 5vw 3rem; text-align:center; }
-  footer .mark{ width:54px; height:43px; color:var(--paper); margin:0 auto 1rem; }
-  .f-wm{ font-family:'Shippori Mincho',serif; font-size:1.7rem; letter-spacing:.3em; margin-bottom:.4rem; }
-  .f-tag{ font-size:.74rem; color:rgba(253,250,245,.45); letter-spacing:.18em; margin-bottom:2rem; }
-  .f-links{ display:flex; gap:1.8rem; justify-content:center; flex-wrap:wrap; margin-bottom:2rem; }
-  .f-links a{ font-size:.8rem; color:rgba(253,250,245,.6); text-decoration:none; letter-spacing:.08em; }
-  .f-links a:hover{ color:var(--white); }
-  .f-copy{ font-size:.7rem; color:rgba(253,250,245,.28); letter-spacing:.1em; }
-
-  /* ---- reveal ---- */
-  .reveal{ opacity:0; transform:translateY(34px); transition:opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
-  .reveal.in{ opacity:1; transform:none; }
-
-  /* ---- responsive ---- */
-  @media(max-width:860px){
-    .split,.plan,.course-top,.access{ grid-template-columns:1fr; }
-    .split.rev{ direction:ltr; }
-    .concept-cards{ grid-template-columns:1fr; }
-    .living-feature{ grid-template-columns:1fr; }
-    .living-photos{ grid-template-columns:1fr; }
-    .reviews{ grid-template-columns:1fr; }
-    .price-card{ grid-template-columns:1fr; }
-    .support-grid{ grid-template-columns:1fr 1fr; }
-    .days{ grid-template-columns:1fr; }
-    .split-figure figcaption{ transform:none; }
-  }
-  @media(max-width:480px){
-    .support-grid{ grid-template-columns:1fr; }
-    .cta-actions,.hero-actions{ flex-direction:column; }
-    .btn{ width:100%; justify-content:center; }
-  }
-  @media (prefers-reduced-motion: reduce){
-    *{ animation:none!important; transition:none!important; }
-    .reveal{ opacity:1; transform:none; }
-    html{ scroll-behavior:auto; }
-  }
+  /* ── LANG SWITCHER ── */
+  .lang-switcher{position:fixed;top:1.2rem;right:1.5rem;z-index:999;display:flex;gap:0;background:rgba(26,22,18,0.75);backdrop-filter:blur(8px);border:1px solid rgba(253,250,245,0.2);border-radius:2px;overflow:hidden;}
+  .lang-btn{display:inline-block;padding:0.45em 0.9em;font-size:0.72rem;letter-spacing:0.12em;color:rgba(253,250,245,0.55);text-decoration:none;font-family:'Noto Sans JP',sans-serif;transition:all 0.25s ease;white-space:nowrap;}
+  .lang-btn.active{background:var(--accent);color:var(--white);}
+  .lang-btn:hover:not(.active){color:var(--white);background:rgba(253,250,245,0.1);}
+  .lang-divider{width:1px;background:rgba(253,250,245,0.2);flex-shrink:0;}
+  .course-tabs{display:flex;margin-top:3rem;border-bottom:1px solid rgba(253,250,245,0.15);}
+  .course-tab{padding:0.8rem 1.5rem;font-size:0.85rem;color:rgba(253,250,245,0.45);cursor:pointer;letter-spacing:0.1em;border-bottom:2px solid transparent;transition:all 0.3s ease;font-family:'Shippori Mincho',serif;}
+  .course-tab.active{color:var(--wood-light);border-bottom-color:var(--accent);}
+  .course-content{display:none;} .course-content.active{display:block;}
+  .course-days{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:2rem;background:rgba(253,250,245,0.08);}
+  .course-day{background:rgba(26,22,18,0.85);padding:2rem 1.5rem;}
+  .course-day-label{font-size:0.65rem;letter-spacing:0.25em;color:var(--accent);margin-bottom:0.4rem;}
+  .course-day-theme{font-family:'Shippori Mincho',serif;font-size:1rem;color:var(--white);font-weight:600;margin-bottom:1rem;}
+  .course-day-items{list-style:none;}
+  .course-day-items li{font-size:0.8rem;color:rgba(253,250,245,0.6);padding:0.4rem 0;border-bottom:1px solid rgba(253,250,245,0.07);font-weight:300;line-height:1.5;}
+  .course-day-items li:last-child{border-bottom:none;}
+  .reviews{padding:12vw 0;background:var(--white);}
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:3rem;}
+  .review-card{padding:2rem;background:var(--paper);border-top:3px solid var(--wood-light);}
+  .review-stars{color:var(--accent);font-size:0.85rem;margin-bottom:0.8rem;}
+  .review-text{font-size:0.87rem;line-height:1.9;color:#3a3028;font-weight:300;margin-bottom:1.2rem;}
+  .review-meta{font-size:0.74rem;color:var(--wood);}
+  .pricing{padding:12vw 0;background:var(--paper);}
+  .pricing-box{background:var(--white);border:1px solid var(--mist);padding:3rem;margin-top:3rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem;}
+  .pricing-label{font-family:'Shippori Mincho',serif;font-size:1.4rem;font-weight:600;margin-bottom:0.8rem;}
+  .pricing-row{margin-bottom:0.5rem;}
+  .pricing-amount{font-family:'Shippori Mincho',serif;font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;line-height:1.3;}
+  .pricing-amount span{font-size:0.85rem;font-weight:400;color:#5a5048;margin-left:0.3rem;}
+  .pricing-note{font-size:0.8rem;color:#5a5048;margin-top:0.8rem;line-height:1.8;font-weight:300;}
+  .discount-badge{display:inline-block;background:var(--accent);color:var(--white);font-size:0.75rem;padding:0.3em 0.9em;letter-spacing:0.1em;margin-top:1rem;font-family:'Shippori Mincho',serif;}
+  .pricing-perks{list-style:none;}
+  .pricing-perks li{padding:0.7rem 0;border-bottom:1px solid var(--mist);font-size:0.88rem;display:flex;align-items:center;gap:0.7rem;font-weight:300;}
+  .pricing-perks li::before{content:'✓';color:var(--accent);font-weight:700;flex-shrink:0;}
+  .support{padding:12vw 0;background:var(--sea);}
+  .support .section-title{color:var(--white);} .support .section-body{color:rgba(253,250,245,0.78);} .support .section-label{color:rgba(253,250,245,0.55);}
+  .support-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:3rem;background:rgba(253,250,245,0.12);}
+  .support-item{background:rgba(74,124,142,0.55);padding:2rem 1.2rem;text-align:center;transition:background 0.3s ease;}
+  .support-item:hover{background:rgba(74,124,142,0.85);}
+  .support-icon{font-size:2rem;margin-bottom:0.7rem;}
+  .support-title{font-family:'Shippori Mincho',serif;font-size:0.92rem;color:var(--white);font-weight:600;margin-bottom:0.5rem;}
+  .support-desc{font-size:0.77rem;color:rgba(253,250,245,0.68);line-height:1.7;font-weight:300;}
+  .cta-section{position:relative;padding:16vw 0;background:var(--ink);text-align:center;overflow:hidden;}
+  .cta-section::before{content:'余泊';font-family:'Shippori Mincho',serif;font-size:28vw;color:rgba(253,250,245,0.025);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;white-space:nowrap;}
+  .cta-section .section-title{color:var(--white);position:relative;z-index:1;}
+  .cta-section .section-body{color:rgba(253,250,245,0.55);max-width:480px;margin:0 auto 3rem;position:relative;z-index:1;}
+  .cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+  .btn-primary{display:inline-block;padding:1em 2.5em;background:var(--accent);color:var(--white);font-family:'Shippori Mincho',serif;font-size:1rem;letter-spacing:0.12em;text-decoration:none;transition:all 0.3s ease;}
+  .btn-primary:hover{background:#a5521f;transform:translateY(-2px);}
+  .btn-secondary{display:inline-block;padding:1em 2.5em;border:1px solid rgba(253,250,245,0.35);color:rgba(253,250,245,0.78);font-family:'Shippori Mincho',serif;font-size:1rem;letter-spacing:0.12em;text-decoration:none;transition:all 0.3s ease;}
+  .btn-secondary:hover{border-color:var(--white);color:var(--white);}
+  .faq{padding:12vw 0;background:var(--paper);}
+  .faq-list{margin-top:3rem;}
+  .faq-item{border-bottom:1px solid var(--mist);}
+  .faq-q{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;cursor:pointer;font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:600;gap:1rem;}
+  .faq-icon{width:26px;height:26px;border:1px solid var(--wood-light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--wood);flex-shrink:0;transition:transform 0.3s ease;}
+  .faq-item.open .faq-icon{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height 0.4s ease;}
+  .faq-item.open .faq-a{max-height:200px;}
+  .faq-a-inner{padding-bottom:1.5rem;font-size:0.9rem;line-height:1.9;color:#5a5048;font-weight:300;}
+  footer{background:var(--ink);padding:4rem 6vw 3rem;text-align:center;}
+  .footer-logo{font-family:'Shippori Mincho',serif;font-size:1.8rem;color:var(--white);letter-spacing:0.25em;margin-bottom:0.5rem;}
+  .footer-tagline{font-size:0.72rem;color:rgba(253,250,245,0.35);letter-spacing:0.2em;margin-bottom:2rem;}
+  .footer-links{display:flex;gap:2rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;}
+  .footer-links a{font-size:0.8rem;color:rgba(253,250,245,0.45);text-decoration:none;letter-spacing:0.1em;transition:color 0.3s ease;}
+  .footer-links a:hover{color:var(--white);}
+  .footer-copy{font-size:0.68rem;color:rgba(253,250,245,0.2);letter-spacing:0.1em;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+  @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease;}
+  .reveal.visible{opacity:1;transform:none;}
+  @media(max-width:768px){.concept-grid,.photo-split{grid-template-columns:1fr;}.photo-split-img{min-height:50vw;}.living-grid{grid-template-columns:repeat(2,1fr);}.course-maps,.course-days{grid-template-columns:1fr;}.reviews-grid,.pricing-box{grid-template-columns:1fr;gap:2rem;}.support-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:480px){.living-grid{grid-template-columns:1fr 1fr;}.cta-buttons{flex-direction:column;align-items:center;}.btn-primary,.btn-secondary{width:100%;text-align:center;}}
 </style>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
 
-<!-- defs: brand mark + icons -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 120 96">
-    <path d="M60 12 C 72 34 88 52 104 62 C 84 52 60 48 60 48 C 60 48 36 52 16 62 C 32 52 48 34 60 12 Z" fill="currentColor"/>
-    <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round">
-      <path d="M20 74 q10 14 20 0"/><path d="M50 74 q10 14 20 0"/><path d="M80 74 q10 14 20 0"/>
-    </g>
-  </symbol>
-</svg>
+<!-- ── LANG SWITCHER ── -->
+<div class="lang-switcher">
+  <a href="index_kr.html" class="lang-btn">한국어</a>
+  <div class="lang-divider"></div>
+  <a href="index.html" class="lang-btn active">日本語</a>
+</div>
 
-<!-- NAV -->
-<nav class="nav" id="nav">
-  <a class="nav-brand" href="#top"><svg class="mark"><use href="#mark"/></svg><span class="wm">余泊</span></a>
-  <div class="nav-links">
-    <a class="navlink" href="#concept">コンセプト</a>
-    <a class="navlink" href="#living">暮らし</a>
-    <a class="navlink" href="#course">巡る</a>
-    <a class="navlink" href="#pricing">料金</a>
-    <a class="navlink" href="#access">アクセス</a>
-    <a class="nav-cta" href="#booking">予約する</a>
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-badge">
+    <div class="hero-badge-main">余　泊</div>
+    <div class="hero-badge-sub">YOHAKU — NAGASAKI</div>
   </div>
-  <a class="nav-cta always" href="#booking" style="display:none">予約</a>
-</nav>
-
-<!-- HERO -->
-<header class="hero" id="top">
-  <img class="hero-img" src="images/hero-sunset.jpg" width="2400" height="1350" alt="大村湾に沈む夕日。穏やかな海と岩、遠くに連なる山並み" fetchpriority="high">
-  <div class="hero-veil"></div>
-  <div class="hero-vert mincho">一日一組・海辺の古民家</div>
-  <div class="hero-inner">
-    <p class="hero-eyebrow reveal">長崎・大村湾を望む一棟貸しの宿</p>
-    <h1 class="hero-title reveal">泊まるのではなく、<br>暮らす。<span class="small">海辺の古民家で過ごす、日本のひととき。</span></h1>
-    <p class="hero-sub reveal">昭和の木造平屋に住むように過ごす数日間。縁側から眺める大村湾の夕日、キッチンで料理する地元の食材、畳に敷く布団。これは旅ではなく、日本の暮らしの体験です。</p>
-    <div class="hero-actions reveal">
-      <a class="btn btn-fill" href="#booking">予約する</a>
-      <a class="btn btn-ghost" href="#concept">余泊を知る</a>
-    </div>
-  </div>
-  <div class="scrolldot"><span></span></div>
-</header>
-
-<!-- PROBLEM -->
-<section class="dark pad" id="problem">
-  <div class="wrap">
-    <p class="label reveal">PROBLEM</p>
-    <h2 class="h2 reveal">「また同じホテル」では、<br>感じられない日本がある。</h2>
-    <blockquote class="problem-quote reveal">どこに泊まっても同じ部屋、同じ朝食。<br>日本らしさって、どこにあるんだろう？</blockquote>
-    <p class="lead reveal">有名な観光地はもう行った。チェーンホテルの快適さも知っている。それでも、旅から帰ったときに「あの場所で暮らしていた」と感じられる——そんな体験がずっと見つからなかった。<br>余泊は、そんな旅人のために一軒の家を用意しました。一日にたった一組だけが過ごす、大村湾を望む古民家です。</p>
+  <div class="hero-content">
+    <p class="hero-eyebrow">長崎・大村湾を望む一日一組の古民家</p>
+    <h1 class="hero-title">泊まるのではなく、<br><em>暮らす。</em></h1>
+    <p class="hero-sub">昭和の木造平屋に住むように過ごす数日間。<br>縁側から眺める大村湾の夕日。<br>キッチンで地元の食材を料理して、和室に眠る。<br>これは旅ではなく、日本の暮らしの体験です。</p>
+    <a href="#booking" class="hero-cta">予約する →</a>
   </div>
 </section>
 
-<!-- CONCEPT -->
-<section class="pad" id="concept" style="background:var(--white)">
-  <div class="wrap">
-    <p class="label reveal">CONCEPT</p>
-    <h2 class="h2 reveal">「日本の住宅体験」×<br>「長崎周辺観光」。</h2>
-    <p class="lead reveal">余泊のコンセプトはシンプルです。一棟まるごとを貸し切り、日本の家での暮らしをそのまま味わう。そして余泊を拠点に、長崎の旅を自分のペースで巡る。</p>
+<section class="affinity">
+  <div class="section-inner">
+    <p class="section-label reveal">PROBLEM</p>
+    <h2 class="section-title reveal">「また同じホテル」<br>では感じられない、<br>本物の日本がある。</h2>
+    <div class="affinity-quote reveal">「どこに泊まっても同じ部屋、同じ朝食。<br>日本らしさって、どこにあるんだろう？」</div>
+    <p class="section-body reveal">有名な観光地はもう行った。チェーンホテルの快適さも知っている。<br>それでも、旅から帰ってきたとき「あの場所で暮らしていた」と感じるような、<br>そんな体験がずっと見つからなかった——。<br><br>余泊はそんな旅人のために、ある一軒の家を用意しました。<br>一日に一組だけが過ごす、大村湾を望む古民家です。</p>
+  </div>
+</section>
 
-    <div class="split reveal">
-      <figure class="split-figure">
-        <img src="images/exterior.jpg" width="1000" height="750" loading="lazy" alt="赤瓦と木の外壁、暖簾の掛かった余泊の玄関">
-        <figcaption class="mincho">一日一組の家</figcaption>
-      </figure>
+<div class="photo-split">
+  <div class="photo-split-img"><img src="exterior2.jpg" alt="余泊 外観" loading="lazy"></div>
+  <div class="photo-split-text">
+    <p class="section-label">YOHAKU</p>
+    <h2 class="section-title">一棟まるごと、<br>あなただけの家。</h2>
+    <p class="section-body">白い暖簾をくぐれば、そこはもう「自分の家」。<br>チェックアウトの時間まで、誰にも邪魔されない<br>プライベートな時間と空間がひろがっています。</p>
+  </div>
+</div>
+
+<section class="concept">
+  <div class="section-inner">
+    <p class="section-label reveal">SOLUTION</p>
+    <h2 class="section-title reveal">「日本の住宅体験」×<br>「長崎周辺観光」。</h2>
+    <p class="section-body reveal">一棟まるごとを貸し切り、日本の家での暮らしをそのまま体験する。<br>そして余泊を拠点に、長崎の旅を自分のペースで巡る。</p>
+    <div class="concept-grid reveal">
+      <div class="concept-card"><div class="concept-number">01</div><div class="concept-card-title">暮らすように泊まる</div><div class="concept-card-body">104㎡の昭和木造平屋を一棟貸切。キッチン・和室・縁側・ワークスペースを自由に使って、まるで自分の家のように。</div></div>
+      <div class="concept-card"><div class="concept-number">02</div><div class="concept-card-title">海と夕日の特等席</div><div class="concept-card-body">大村湾を望む縁側は一日一組だけのプライベート空間。誰にも邪魔されない静けさの中で、海に沈む夕日をひとり占め。</div></div>
+      <div class="concept-card"><div class="concept-number">03</div><div class="concept-card-title">長崎を巡る拠点に</div><div class="concept-card-body">長崎空港から車で約15分。グラバー園・軍艦島・雲仙・ハウステンボス・波佐見焼・有田焼へのアクセスも提案。連泊するほど旅が豊かに。</div></div>
+      <div class="concept-card"><div class="concept-number">04</div><div class="concept-card-title">安心のサポート体制</div><div class="concept-card-body">多言語対応のチェックイン案内と周辺観光情報。日本語・英語・韓国語でのご質問・相談も歓迎です。</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="living">
+  <div class="section-inner">
+    <p class="section-label reveal">EXPERIENCE</p>
+    <h2 class="section-title reveal">余泊の暮らし</h2>
+    <p class="section-body reveal">使い込まれた木の温もり、畳の香り、縁側から差し込む光。<br>余泊の一日は、ここにしかない感触に満ちています。</p>
+  </div>
+  <div class="living-grid reveal" style="margin-top:3rem;">
+    <div class="living-item"><img src="living2.jpg" alt="居間・和室" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">🛋️</div><div class="living-item-name">居間・和室</div><div class="living-item-desc">畳と木に囲まれた、日本の時間が流れる空間。</div></div></div>
+    <div class="living-item"><img src="engawa-sea.jpg" alt="縁側・海の眺め" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">🌊</div><div class="living-item-name">縁側・海の眺め</div><div class="living-item-desc">窓の向こうに広がる大村湾。朝も夜も、ここだけの景色。</div></div></div>
+    <div class="living-item"><img src="kitchen.jpg" alt="キッチン" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">🍳</div><div class="living-item-name">キッチン</div><div class="living-item-desc">地元の食材で料理できる本格キッチン。近くのスーパーで買い出しを。</div></div></div>
+    <div class="living-item"><img src="bath.jpg" alt="露天風呂" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">♨️</div><div class="living-item-name">露天風呂</div><div class="living-item-desc">旅の疲れをほぐす開放的なお風呂。夜空を見上げながら。</div></div></div>
+    <div class="living-item"><img src="workspace.jpg" alt="ワークスペース" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">💻</div><div class="living-item-name">ワークスペース</div><div class="living-item-desc">旅しながら仕事もできる環境。長期滞在にも対応。</div></div></div>
+    <div class="living-item"><img src="bedroom.jpg" alt="寝室" loading="lazy"><div class="living-item-overlay"></div><div class="living-item-info"><div class="living-item-icon">🛏️</div><div class="living-item-name">寝室</div><div class="living-item-desc">ダブルベッドとセミダブルベッド、人数により和室のお布団のご用意があります。</div></div></div>
+  </div>
+</section>
+
+<div class="photo-split">
+  <div class="photo-split-text" style="background:#2d3a28;">
+    <p class="section-label" style="color:rgba(196,168,130,0.7);">SUNSET</p>
+    <h2 class="section-title" style="color:var(--white);">一日の終わりを、<br>大村湾とともに。</h2>
+    <p class="section-body" style="color:rgba(253,250,245,0.68);">夕方、縁側に腰をおろして海を眺める。<br>空がオレンジに染まり、水面が揺れる。<br>このために、ここに来た——そう思える瞬間が待っています。</p>
+  </div>
+  <div class="photo-split-img"><img src="bay-dusk2.jpg" alt="大村湾の夕日" loading="lazy"></div>
+</div>
+
+<section class="floorplan">
+  <div class="section-inner">
+    <p class="section-label reveal">FLOOR PLAN</p>
+    <h2 class="section-title reveal">104㎡の一棟を、<br>まるごとあなたへ。</h2>
+    <p class="section-body reveal">和室2間・居間・キッチン・浴室・書斎・露天風呂。<br>広縁（縁側）から大村湾を一望できる、昭和の木造平屋。</p>
+    <div class="floorplan-img reveal"><img src="floorplan2.jpg" alt="余泊 間取り図" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="course">
+  <div class="section-inner">
+    <p class="section-label reveal">MODEL COURSE</p>
+    <h2 class="section-title reveal">余泊を拠点に、<br>長崎を巡る。</h2>
+    <p class="section-body reveal">長崎空港から車で約15分の好立地。南に長崎市内、北にハウステンボス。<br>波佐見焼・有田焼のショッピングも楽しめます。連泊するほど、旅の密度が上がります。</p>
+    <div class="course-maps reveal">
+      <img src="map-full.jpg" alt="長崎周辺マップ" loading="lazy">
+      <img src="surroundings.jpg" alt="周辺環境" loading="lazy">
+    </div>
+    <div class="course-tabs reveal">
+      <div class="course-tab active" onclick="showCourse('2n3d',this)">2泊3日</div>
+      <div class="course-tab" onclick="showCourse('1n2d',this)">1泊2日</div>
+      <div class="course-tab" onclick="showCourse('3n4d',this)">3泊4日</div>
+    </div>
+    <div id="course-2n3d" class="course-content active reveal">
+      <div class="course-days">
+        <div class="course-day"><div class="course-day-label">DAY 1</div><div class="course-day-theme">暮らしはじめる日</div><ul class="course-day-items"><li>長崎空港着 → チェックイン（約15分）</li><li>近くのスーパーで地元の食材を買い出し</li><li>縁側で大村湾の夕日を眺める</li><li>キッチンで自炊を楽しむ</li></ul></div>
+        <div class="course-day"><div class="course-day-label">DAY 2</div><div class="course-day-theme">長崎市内・異国情緒</div><ul class="course-day-items"><li>グラバー園・大浦天主堂（世界遺産）</li><li>出島・眼鏡橋を散歩</li><li>新地中華街でちゃんぽん</li><li>稲佐山から長崎の夜景を一望</li><li>余泊に戻り夜を過ごす</li></ul></div>
+        <div class="course-day"><div class="course-day-label">DAY 3</div><div class="course-day-theme">北へ・帰路</div><ul class="course-day-items"><li>ハウステンボスを半日観光</li><li>波佐見焼・有田焼でショッピング</li><li>長崎空港から出発</li></ul></div>
+      </div>
+    </div>
+    <div id="course-1n2d" class="course-content">
+      <div class="course-days">
+        <div class="course-day"><div class="course-day-label">DAY 1</div><div class="course-day-theme">長崎を凝縮して楽しむ</div><ul class="course-day-items"><li>長崎空港着 → チェックイン</li><li>グラバー園・大浦天主堂へ</li><li>新地中華街でディナー</li><li>稲佐山の夜景</li><li>余泊に帰宅・就寝</li></ul></div>
+        <div class="course-day"><div class="course-day-label">DAY 2</div><div class="course-day-theme">朝の余泊・帰路</div><ul class="course-day-items"><li>縁側で朝の大村湾を眺める</li><li>ゆっくり朝食・チェックアウト</li><li>大村湾岸ドライブ</li><li>長崎空港から出発</li></ul></div>
+        <div class="course-day" style="opacity:0.35;"><div class="course-day-label">OPTION</div><div class="course-day-theme">連泊でさらに充実</div><ul class="course-day-items"><li>雲仙温泉（約90分）</li><li>波佐見焼・有田焼でショッピング</li><li>ハウステンボス観光</li></ul></div>
+      </div>
+    </div>
+    <div id="course-3n4d" class="course-content">
+      <div class="course-days">
+        <div class="course-day"><div class="course-day-label">DAY 1</div><div class="course-day-theme">暮らしはじめる日</div><ul class="course-day-items"><li>到着・チェックイン・買い出し</li><li>縁側でゆったり過ごす</li><li>キッチンで夕食を自炊</li></ul></div>
+        <div class="course-day"><div class="course-day-label">DAY 2</div><div class="course-day-theme">長崎市内・異国情緒</div><ul class="course-day-items"><li>グラバー園・出島・眼鏡橋</li><li>新地中華街でランチ</li><li>長崎水辺の森公園・旧居留地散策</li><li>稲佐山の夜景</li></ul></div>
+        <div class="course-day"><div class="course-day-label">DAY 3</div><div class="course-day-theme">やきもの街道とハウステンボス</div><ul class="course-day-items"><li>波佐見焼・有田焼の窯元めぐり</li><li>ショッピング・ギャラリー鑑賞</li><li>佐世保バーガーでランチ</li><li>余泊に戻り、縁側で夕焼け</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="section-inner">
+    <p class="section-label reveal">GUEST VOICES</p>
+    <h2 class="section-title reveal">泊まった方の声</h2>
+    <div class="reviews-grid reveal">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">縁側から眺める大村湾の夕日が忘れられません。ホテルでは絶対に味わえない「家にいる感覚」があって、旅なのに不思議と落ち着きました。</p><div class="review-meta">🇰🇷 韓国・ソウル｜2名｜2025年3月</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">キッチンで地元のスーパーで買った食材を料理して食べた夕食が最高でした。4人で一棟借りると一人あたりもリーズナブルで全員大満足。</p><div class="review-meta">🇰🇷 韓国・釜山｜4名｜2025年4月</div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">長崎空港からすぐの立地なのに、静かで自然に囲まれていてびっくり。2泊しましたが、長崎市内もハウステンボスも無理なく行けて効率的でした。</p><div class="review-meta">🇯🇵 東京｜2名｜2025年11月</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing">
+  <div class="section-inner">
+    <p class="section-label reveal">PRICING</p>
+    <h2 class="section-title reveal">料金・連泊割引</h2>
+    <div class="pricing-box reveal">
       <div>
-        <h3 class="mincho" style="font-size:1.4rem;font-weight:600;margin-bottom:1rem">玄関の暖簾をくぐれば、<br>そこはもう「自分の家」。</h3>
-        <p style="font-size:.95rem;line-height:2;color:#4a4036">チェックインの瞬間から、家まるごとがあなたのもの。誰にも気兼ねせず、好きな時間に起き、料理をして、湯に浸かる。ホテルの一室では決して味わえない、家での自由がここにあります。</p>
+        <div class="pricing-label">1棟貸切・1泊</div>
+        <div class="pricing-row"><div class="pricing-amount">¥29,370〜<span>/ 棟（2名）</span></div></div>
+        <div class="pricing-row"><div class="pricing-amount">¥41,140〜<span>/ 棟（4名）</span></div></div>
+        <p class="pricing-note">※シーズン・曜日・人数により変動します。<br>グループ利用でコストパフォーマンス◎</p>
+        <div class="discount-badge">連泊割引あり</div>
+        <p class="pricing-note" style="margin-top:0.8rem;">当サイトからご予約いただき、連泊される場合は、<br>2泊目以降のご宿泊料金が<strong>10％オフ</strong>となります。</p>
       </div>
-    </div>
-
-    <div class="split rev reveal" style="margin-top:3rem">
-      <figure class="split-figure">
-        <img src="images/window-sea.jpg" width="2000" height="1474" loading="lazy" alt="室内の大きな窓越しに見える、夕暮れの大村湾と松">
-        <figcaption class="mincho">窓辺の海</figcaption>
-      </figure>
       <div>
-        <h3 class="mincho" style="font-size:1.4rem;font-weight:600;margin-bottom:1rem">窓の向こうは、<br>いつも大村湾。</h3>
-        <p style="font-size:.95rem;line-height:2;color:#4a4036">朝は穏やかな水面、夕は茜色に染まる空。一日として同じ表情のない海が、暮らしのすぐ隣にあります。何をするでもなく、ただ眺める時間こそが贅沢です。</p>
+        <ul class="pricing-perks">
+          <li>1棟まるごと貸切（最大8名）</li>
+          <li>フルキッチン・調理器具完備</li>
+          <li>和室2間・居間・縁側すべて使用可</li>
+          <li>露天風呂・浴室完備</li>
+          <li>ワークスペース・Wi-Fi完備</li>
+          <li>多言語対応チェックイン案内</li>
+          <li>駐車場無料</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="concept-cards reveal">
-      <div class="ccard"><span class="no mincho">01</span>
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/></svg>
-        <h3>暮らすように泊まる</h3><p>104㎡の昭和木造平屋を一棟貸切。キッチン・和室・縁側・ワークスペースを自由に使い、自分の家のように過ごせます。</p></div>
-      <div class="ccard"><span class="no mincho">02</span>
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M2 18c3-2 5-2 5-2M22 18c-3-2-5-2-5-2M3 21c4-3 14-3 18 0"/></svg>
-        <h3>海と夕日の特等席</h3><p>大村湾を望む縁側は、一日一組だけのプライベート空間。誰にも邪魔されない静けさで、海に沈む夕日をひとり占め。</p></div>
-      <div class="ccard"><span class="no mincho">03</span>
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11l9-7 9 7"/><circle cx="12" cy="14" r="3"/><path d="M5 21v-7M19 21v-7"/></svg>
-        <h3>長崎を巡る拠点に</h3><p>長崎空港から車で約15分。長崎市内・ハウステンボス・雲仙への動き方を提案。連泊するほど旅が豊かになります。</p></div>
-      <div class="ccard"><span class="no mincho">04</span>
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        <h3>言葉の壁がない安心</h3><p>日本語・英語・韓国語での案内とお問い合わせ対応。チェックイン手順も多言語で、はじめての方も安心です。</p></div>
     </div>
   </div>
 </section>
 
-<!-- LIVING -->
-<section class="pad" id="living" style="background:var(--paper-2)">
-  <div class="wrap">
-    <p class="label reveal">EXPERIENCE</p>
-    <h2 class="h2 reveal">余泊の、暮らし。</h2>
-    <p class="lead reveal">使い込まれた木の温もり、畳の香り、縁側から差し込む光。余泊の一日は、ここにしかない感触に満ちています。</p>
-
-    <div class="living-photos reveal">
-      <img src="images/living.jpg" width="1000" height="750" loading="lazy" alt="木の天井と畳、座卓のある居間。奥の窓から庭の緑が見える">
-      <div class="stack">
-        <img src="images/window-sea.jpg" width="2000" height="1474" loading="lazy" alt="窓越しの大村湾">
-        <img src="images/bay-dusk.jpg" width="1000" height="750" loading="lazy" alt="松のシルエットと夕暮れの大村湾">
-      </div>
-    </div>
-
-    <div class="living-feature">
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 3v7a3 3 0 0 0 6 0V3M8 10v11M18 3c-1.5 0-2.5 1.5-2.5 4s1 4 2.5 4M18 3v18"/></svg>
-        <h4>キッチン</h4><p>地元の食材を調理できる本格キッチン。近くのスーパーで買い出しを楽しんで。</p></div>
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="9" r="3.4"/><path d="M3 17c2-1.5 4-1.5 4.5-1.5M21 17c-2-1.5-4-1.5-4.5-1.5M3.5 20c4-2.5 13-2.5 17 0"/></svg>
-        <h4>縁側</h4><p>大村湾を望む特等席。朝のコーヒーも、夕暮れの一杯も、ここで。</p></div>
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M3 12h18M7 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg>
-        <h4>和室</h4><p>畳に布団を敷いて眠る、日本の夜。昭和の木造の静けさを体で感じる。</p></div>
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 13h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M8 9c0-1 .8-1.5.8-2.5S8 4 8 4M12 9c0-1 .8-1.5.8-2.5S12 4 12 4M16 9c0-1 .8-1.5.8-2.5S16 4 16 4"/></svg>
-        <h4>お風呂・露天</h4><p>旅の疲れをほぐす浴室と露天風呂。一日の終わりを、ゆったりと。</p></div>
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 20h20"/></svg>
-        <h4>ワークスペース</h4><p>旅をしながら仕事もできる環境。長期滞在・ワーケーションにも。</p></div>
-      <div class="lf reveal">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 21V10l9-6 9 6v11z"/><path d="M3 21h18"/><circle cx="12" cy="13" r="1.6"/></svg>
-        <h4>プライベートな庭</h4><p>一棟貸切だから、庭も玄関もすべてあなただけのもの。</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- FLOORPLAN -->
-<section class="pad" id="plan" style="background:var(--white)">
-  <div class="wrap">
-    <p class="label reveal">THE HOUSE</p>
-    <h2 class="h2 reveal">一軒まるごと、<br>あなたの家に。</h2>
-    <div class="plan">
-      <img class="reveal" src="images/floorplan.jpg" width="2000" height="1500" loading="lazy" alt="余泊の間取り図。2つの和室、居間、寝室、キッチン、縁側、書斎、露天風呂">
-      <ul class="specs reveal">
-        <li><span>建物</span><span>木造平屋建て</span></li>
-        <li><span>延べ面積</span><span>104㎡（32坪）</span></li>
-        <li><span>敷地面積</span><span>384㎡（116坪）</span></li>
-        <li><span>定員</span><span>最大8名</span></li>
-        <li><span>間取り</span><span>和室2・居間・寝室・書斎</span></li>
-        <li><span>設備</span><span>フルキッチン・縁側・露天風呂・ワークスペース・Wi-Fi</span></li>
-        <li><span>駐車場</span><span>無料・敷地内</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- COURSE -->
-<section class="dark pad" id="course">
-  <div class="wrap">
-    <div class="course-top">
-      <div>
-        <p class="label reveal">MODEL COURSE</p>
-        <h2 class="h2 reveal">余泊を拠点に、<br>長崎を巡る。</h2>
-        <p class="lead reveal">長崎空港から車で約15分。南に長崎市内、北にハウステンボス。連泊するほど、旅の密度が上がります。</p>
-      </div>
-      <div class="course-map reveal">
-        <img src="images/map-nagasaki.jpg" width="1600" height="1600" loading="lazy" alt="余泊を中心とした長崎周辺の地図。長崎空港・長崎市内・ハウステンボス・佐世保・波佐見/有田への位置関係">
-      </div>
-    </div>
-
-    <div class="tabs reveal">
-      <button class="tab active" data-t="c2">2泊3日</button>
-      <button class="tab" data-t="c1">1泊2日</button>
-      <button class="tab" data-t="c3">3泊4日</button>
-    </div>
-
-    <div id="c2" class="pane active">
-      <div class="days">
-        <div class="day"><div class="d">DAY 1</div><h4 class="mincho">暮らしはじめる日</h4>
-          <ul><li>長崎空港着 → チェックイン（約15分）</li><li>近くのスーパーで地元の食材を買い出し</li><li>縁側で大村湾の夕日を眺める</li><li>キッチンで自炊を楽しむ</li><li>和室に布団を敷いて就寝</li></ul></div>
-        <div class="day"><div class="d">DAY 2</div><h4 class="mincho">長崎市内・異国情緒</h4>
-          <ul><li>グラバー園・大浦天主堂（世界遺産）</li><li>出島・眼鏡橋を散歩</li><li>新地中華街でちゃんぽん</li><li>稲佐山から長崎の夜景を一望</li><li>余泊に戻り、のんびり夜を過ごす</li></ul></div>
-        <div class="day"><div class="d">DAY 3</div><h4 class="mincho">北へ・帰路</h4>
-          <ul><li>ハウステンボスを半日観光</li><li>大村湾岸をドライブ</li><li>長崎空港から出発</li></ul></div>
-      </div>
-    </div>
-
-    <div id="c1" class="pane">
-      <div class="days">
-        <div class="day"><div class="d">DAY 1</div><h4 class="mincho">長崎を凝縮して楽しむ</h4>
-          <ul><li>長崎空港着 → チェックイン</li><li>グラバー園・大浦天主堂へ</li><li>新地中華街でディナー</li><li>稲佐山の夜景</li><li>余泊に帰宅・就寝</li></ul></div>
-        <div class="day"><div class="d">DAY 2</div><h4 class="mincho">朝の余泊・帰路</h4>
-          <ul><li>縁側で朝の大村湾を眺める</li><li>ゆっくり朝食・チェックアウト</li><li>大村湾岸ドライブ</li><li>長崎空港から出発</li></ul></div>
-        <div class="day ghost"><div class="d">＋</div><h4 class="mincho">連泊でさらに充実</h4>
-          <ul><li>雲仙温泉（約75分）</li><li>ハウステンボス観光</li><li>軍艦島クルーズ（希望者）</li></ul></div>
-      </div>
-    </div>
-
-    <div id="c3" class="pane">
-      <div class="days">
-        <div class="day"><div class="d">DAY 1</div><h4 class="mincho">暮らしはじめる日</h4>
-          <ul><li>到着・チェックイン・買い出し</li><li>縁側でゆったり過ごす</li><li>キッチンで夕食を自炊</li></ul></div>
-        <div class="day"><div class="d">DAY 2</div><h4 class="mincho">長崎市内・歴史探訪</h4>
-          <ul><li>グラバー園・出島・眼鏡橋</li><li>新地中華街でランチ</li><li>平和公園・原爆資料館</li><li>稲佐山の夜景</li></ul></div>
-        <div class="day"><div class="d">DAY 3</div><h4 class="mincho">雲仙・大自然</h4>
-          <ul><li>雲仙温泉（地獄めぐり）</li><li>温泉でゆっくり過ごす</li><li>余泊に戻り、縁側で夕焼け</li></ul></div>
-      </div>
-    </div>
-    <p class="course-note">※ 軍艦島クルーズは事前予約制（天候により欠航あり）。ご希望の方へご案内します。各スポットへは車での移動が便利です（レンタカーは長崎空港で）。</p>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="pad" id="voices" style="background:var(--white)">
-  <div class="wrap">
-    <p class="label reveal">GUEST VOICES</p>
-    <h2 class="h2 reveal">泊まった方の、声。</h2>
-    <div class="reviews">
-      <div class="rev reveal">
-        <div class="stars">★★★★★</div>
-        <p>縁側から眺める大村湾の夕日が忘れられません。ホテルでは絶対に味わえない「家にいる感覚」があって、旅なのに不思議と心が落ち着きました。</p>
-        <div class="who">韓国・ソウル｜2名｜2025年3月</div></div>
-      <div class="rev reveal">
-        <div class="stars">★★★★★</div>
-        <p>地元のスーパーで買った食材をキッチンで料理した夕食が最高でした。グループで一棟借りると一人あたりもリーズナブル。4人全員、大満足です。</p>
-        <div class="who">韓国・釜山｜4名｜2025年4月</div></div>
-      <div class="rev reveal">
-        <div class="stars">★★★★★</div>
-        <p>長崎空港からすぐの立地なのに、静かで自然に囲まれていて驚きました。2泊して、長崎市内もハウステンボスも無理なく回れて効率的でした。</p>
-        <div class="who">日本・東京｜2名｜2025年11月</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRICING -->
-<section class="pad" id="pricing" style="background:var(--paper-2)">
-  <div class="wrap">
-    <p class="label reveal">PRICING</p>
-    <h2 class="h2 reveal">料金・連泊割引。</h2>
-    <div class="price-card reveal">
-      <div>
-        <div class="price-sub mincho">一棟貸切・1泊</div>
-        <div class="price-amt">¥40,000〜<small>/ 棟</small></div>
-        <p class="price-note">※シーズン・人数により変動します。<br>最大8名までご利用可。8名なら<b>1人あたり約¥5,000〜</b>。グループ利用ほどお得です。</p>
-        <span class="badge">連泊割引あり</span>
-        <p class="price-note">2泊以上のご予約で割引を適用。長崎市内・雲仙・ハウステンボスを組み合わせた2〜3泊がおすすめです。</p>
-      </div>
-      <ul class="perks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>一棟まるごと貸切（最大8名）</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>フルキッチン・調理器具完備</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>和室・居間・縁側・露天風呂</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>ワークスペース・Wi-Fi完備</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>多言語チェックイン案内</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>周辺観光情報の提供</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>駐車場無料・敷地内</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- SUPPORT + ACCESS -->
-<section class="sea-bg pad" id="access">
-  <div class="wrap">
-    <p class="label reveal">SUPPORT &amp; ACCESS</p>
-    <h2 class="h2 reveal">言葉の壁がない、滞在を。</h2>
-    <p class="lead reveal">海外からのゲストにも安心して過ごしていただけるよう、多言語でのサポートを用意しています。</p>
+<section class="support">
+  <div class="section-inner">
+    <p class="section-label reveal">SUPPORT</p>
+    <h2 class="section-title reveal">言葉の壁がない滞在を。</h2>
+    <p class="section-body reveal">海外からのゲストにも安心して余泊を楽しんでいただけるよう、多言語でのサポートを用意しています。</p>
     <div class="support-grid reveal">
-      <div class="sup">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
-        <h4>多言語チェックイン案内</h4><p>日本語・英語・韓国語の案内資料を準備。スムーズに入居できます。</p></div>
-      <div class="sup">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></svg>
-        <h4>周辺観光情報</h4><p>長崎の見どころ・アクセス・おすすめスポットをまとめてご提供。</p></div>
-      <div class="sup">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        <h4>多言語問い合わせ対応</h4><p>ご質問・ご相談は日本語・英語・韓国語で。お気軽にどうぞ。</p></div>
-      <div class="sup">
-        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 17h14l-1.5-5.5A2 2 0 0 0 15.6 10H8.4a2 2 0 0 0-1.9 1.5L5 17z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg>
-        <h4>アクセスサポート</h4><p>長崎空港から車で約15分。公共交通でのアクセスもご案内。</p></div>
-    </div>
-
-    <div class="access">
-      <img class="reveal" src="images/siteplan.jpg" width="1600" height="1131" loading="lazy" alt="余泊の敷地配置図。大村湾への眺望と駐車場の位置">
-      <ul class="ai reveal">
-        <li><b>住所</b>長崎県大村市松原2丁目170-5</li>
-        <li><b>最寄空港</b>長崎空港から車で約15分</li>
-        <li><b>長崎市内</b>車で約45〜50分（高速利用）</li>
-        <li><b>ハウステンボス</b>車で約30〜40分</li>
-        <li><b>雲仙温泉</b>車で約75分</li>
-        <li><b>駐車場</b>敷地内・無料</li>
-      </ul>
+      <div class="support-item"><div class="support-icon">📋</div><div class="support-title">多言語チェックイン案内</div><div class="support-desc">日本語・英語・韓国語対応の案内資料を準備。スムーズに入居できます。</div></div>
+      <div class="support-item"><div class="support-icon">🗺️</div><div class="support-title">周辺観光情報</div><div class="support-desc">長崎の見どころ・アクセス方法・おすすめスポットをまとめた資料を提供。</div></div>
+      <div class="support-item"><div class="support-icon">💬</div><div class="support-title">多言語問い合わせ対応</div><div class="support-desc">日本語・英語・韓国語でご質問・相談をお受けします。</div></div>
+      <div class="support-item"><div class="support-icon">🚗</div><div class="support-title">アクセスサポート</div><div class="support-desc">長崎空港から車で約15分。公共交通機関でのアクセス方法もご案内します。</div></div>
     </div>
   </div>
 </section>
 
-<!-- CTA / BOOKING -->
-<section class="cta pad" id="booking">
-  <img class="cta-bg" src="images/bay-dusk.jpg" width="1000" height="750" loading="lazy" alt="">
-  <div class="cta-veil"></div>
-  <div class="wrap inner">
-    <p class="label reveal" style="justify-content:center;color:rgba(253,250,245,.6)">BOOKING</p>
-    <h2 class="h2 reveal">一日一組だけの家が、<br>あなたを待っています。</h2>
-    <p class="lead reveal">ご希望の日程が埋まる前に。特に韓国の大型連休シーズンは、早めのご予約をおすすめします。</p>
-    <div class="cta-actions reveal">
-      <a class="btn btn-fill" href="https://www.booking.com" target="_blank" rel="noopener">Booking.comで予約</a>
-      <a class="btn btn-ghost" href="https://www.airbnb.com" target="_blank" rel="noopener">Airbnbで予約</a>
-      <a class="btn btn-ghost" href="https://www.yohaku-stay.com/" target="_blank" rel="noopener">公式サイト・お問い合わせ</a>
+<section class="cta-section" id="booking">
+  <div class="section-inner">
+    <p class="section-label" style="color:rgba(253,250,245,0.35);position:relative;z-index:1;">BOOKING</p>
+    <h2 class="section-title">一日一組だけの家が、<br>あなたを待っています。</h2>
+    <p class="section-body">予約はご希望の日程が埋まる前に。<br>特に韓国の大型連休シーズンは早めのご予約をおすすめします。</p>
+    <div class="cta-buttons">
+      <a href="https://www.booking.com/hotel/jp/yohaku.ja.html?aid=356980&label=gog235jc-10CAsodUIGeW9oYWt1SBVYA2h1iAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALqys7QBsACAdICJDA3YjU2ODg3LWRkOTktNDk5Ny05YjNkLTUxMzE1NjhkZmJlZdgCAeACAQ&sid=f8984f2ce9277d28c3fded207805d987&dest_id=-240631&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1779672436&srpvid=f3a30a35955a012a&type=total&ucfs=1&" class="btn-primary" target="_blank">Booking.comで予約する</a>
+      <a href="https://reserve.489ban.net/client/yohaku-stay/0/plan/id/173077/stay" class="btn-secondary" target="_blank">公式サイトで予約する</a>
     </div>
+    <p style="margin-top:1.5rem;font-size:0.8rem;color:rgba(253,250,245,0.3);position:relative;z-index:1;letter-spacing:0.05em;">直接予約・お問い合わせは各予約サイトのメッセージ機能からどうぞ</p>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="pad" id="faq" style="background:var(--paper)">
-  <div class="wrap" style="max-width:840px">
-    <p class="label reveal">FAQ</p>
-    <h2 class="h2 reveal">よくある質問。</h2>
+<section class="faq">
+  <div class="section-inner">
+    <p class="section-label reveal">FAQ</p>
+    <h2 class="section-title reveal">よくある質問</h2>
     <div class="faq-list reveal">
-      <div class="fitem"><div class="fq"><span>何名まで泊まれますか？</span><span class="pm"></span></div><div class="fa"><p>最大8名までご利用いただけます。家族・友人グループでの貸切に最適で、人数が多いほど一人あたりの料金もお得になります。</p></div></div>
-      <div class="fitem"><div class="fq"><span>英語・韓国語での対応は可能ですか？</span><span class="pm"></span></div><div class="fa"><p>はい。英語・韓国語でのご案内・お問い合わせ対応が可能です。チェックイン案内資料も多言語に対応しています。</p></div></div>
-      <div class="fitem"><div class="fq"><span>長崎空港からのアクセスは？</span><span class="pm"></span></div><div class="fa"><p>長崎空港から車で約15分です。敷地内に無料駐車場を完備。公共交通でのアクセスは、予約確定後に詳しくご案内します。</p></div></div>
-      <div class="fitem"><div class="fq"><span>食事は自炊のみですか？</span><span class="pm"></span></div><div class="fa"><p>フルキッチンを完備していますので自炊が可能です。車で数分のスーパーや近隣のレストランもご利用いただけます。朝食・夕食の提供はございません。</p></div></div>
-      <div class="fitem"><div class="fq"><span>連泊割引はありますか？</span><span class="pm"></span></div><div class="fa"><p>2泊以上のご予約で割引を適用します。長崎市内・雲仙・ハウステンボスなど周辺観光を組み合わせた2〜3泊のご滞在がおすすめです。</p></div></div>
-      <div class="fitem"><div class="fq"><span>支払い方法は？</span><span class="pm"></span></div><div class="fa"><p>各予約サイト（Booking.com・Airbnb等）経由のお支払いは、各サイトの決済方法（クレジットカード等）に準じます。</p></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>何名まで泊まれますか？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">最大8名までご利用いただけます。家族・友人グループでの貸切に最適です。グループでご利用いただくと、1人あたりの料金もお得になります。</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>英語・韓国語での対応は可能ですか？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">はい、英語・韓国語でのご案内・お問い合わせ対応が可能です。チェックイン案内資料も多言語対応しています。</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>長崎空港からのアクセスは？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">長崎空港から車で約15分です。無料駐車場を完備しています。公共交通機関でのアクセス方法については、予約確定後に詳しいご案内をお送りします。</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>食事は自炊のみですか？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">フルキッチンを完備していますので自炊が可能です。また、車で数分のスーパーや、近隣のレストランもご利用いただけます。朝食・夕食の提供はございません。</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>連泊割引はありますか？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">当サイトからご予約いただき連泊される場合は、2泊目以降のご宿泊料金が10％オフとなります。長崎市内・波佐見焼・有田焼・ハウステンボスなど周辺観光を組み合わせる2〜3泊のご滞在がおすすめです。</div></div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)"><span>クレジットカードは使えますか？</span><div class="faq-icon">+</div></div><div class="faq-a"><div class="faq-a-inner">各予約サイト（Booking.com等）経由でのお支払いは、各サイトの決済方法に準じます。クレジットカード・PayPal等でお支払いいただけます。</div></div></div>
     </div>
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
-  <svg class="mark"><use href="#mark"/></svg>
-  <div class="f-wm mincho">余 泊</div>
-  <div class="f-tag">YOHAKU — 長崎・大村湾を望む一日一組の古民家</div>
-  <div class="f-links">
-    <a href="#concept">コンセプト</a>
-    <a href="#living">暮らし</a>
-    <a href="#course">巡る</a>
-    <a href="#pricing">料金</a>
-    <a href="#booking">予約</a>
-    <a href="https://www.yohaku-stay.com/" target="_blank" rel="noopener">公式サイト</a>
+  <div class="footer-logo">余 泊</div>
+  <div class="footer-tagline">YOHAKU — 長崎・大村湾を望む一日一組の古民家</div>
+  <div class="footer-links">
+    <a href="https://www.booking.com/hotel/jp/yohaku.ja.html?aid=356980&label=gog235jc-10CAsodUIGeW9oYWt1SBVYA2h1iAEBmAEzuAEXyAEM2AED6AEB-AEBiAIBqAIBuALqys7QBsACAdICJDA3YjU2ODg3LWRkOTktNDk5Ny05YjNkLTUxMzE1NjhkZmJlZdgCAeACAQ&sid=f8984f2ce9277d28c3fded207805d987&dest_id=-240631&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1779672436&srpvid=f3a30a35955a012a&type=total&ucfs=1&" target="_blank">Booking.com</a>
+    <a href="https://reserve.489ban.net/client/yohaku-stay/0/plan/id/173077/stay" target="_blank">公式サイト予約</a>
+    <a href="https://yohaku-stay.com" target="_blank">余泊公式サイト</a>
+    <a href="#booking">予約する</a>
   </div>
-  <div class="f-copy">© 2026 余泊 Yohaku. All rights reserved.</div>
+  <div class="footer-copy">© 2026 余泊 Yohaku. All rights reserved.</div>
 </footer>
 
 <script>
-  // sticky nav
-  const nav=document.getElementById('nav');
-  const onScroll=()=>{ nav.classList.toggle('solid', window.scrollY>40); };
-  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
-
-  // hero parallax (motion-safe)
-  const heroImg=document.querySelector('.hero-img');
-  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(heroImg && !reduce){
-    window.addEventListener('scroll',()=>{ const y=window.scrollY; if(y<window.innerHeight) heroImg.style.transform='translate3d(0,'+(y*0.18)+'px,0) scale(1.04)'; },{passive:true});
-  }
-
-  // tabs
-  document.querySelectorAll('.tab').forEach(t=>{
-    t.addEventListener('click',()=>{
-      document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
-      document.querySelectorAll('.pane').forEach(x=>x.classList.remove('active'));
-      t.classList.add('active');
-      document.getElementById(t.dataset.t).classList.add('active');
-    });
-  });
-
-  // faq
-  document.querySelectorAll('.fq').forEach(q=>{
-    q.addEventListener('click',()=>{
-      const it=q.parentElement; const open=it.classList.contains('open');
-      document.querySelectorAll('.fitem').forEach(i=>i.classList.remove('open'));
-      if(!open) it.classList.add('open');
-    });
-  });
-
-  // reveal
-  const io=new IntersectionObserver((es)=>{
-    es.forEach((e,i)=>{ if(e.isIntersecting){ setTimeout(()=>e.target.classList.add('in'), Math.min(i*60,180)); io.unobserve(e.target);} });
-  },{threshold:0.12, rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+function showCourse(id,tab){document.querySelectorAll('.course-content').forEach(el=>el.classList.remove('active'));document.querySelectorAll('.course-tab').forEach(el=>el.classList.remove('active'));document.getElementById('course-'+id).classList.add('active');tab.classList.add('active');}
+function toggleFaq(qEl){const item=qEl.parentElement;const isOpen=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!isOpen)item.classList.add('open');}
+const observer=new IntersectionObserver((entries)=>{entries.forEach((entry,i)=>{if(entry.isIntersecting)setTimeout(()=>entry.target.classList.add('visible'),i*80);});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
 </body>
 </html>
